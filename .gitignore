@@ -8,3 +8,5 @@ wheels/
 dbt_project_1\profiles.yml
 # Virtual environments
 .venv
+.vscode/
+/logs/
